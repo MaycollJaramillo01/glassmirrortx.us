@@ -8,7 +8,11 @@ type City = {
   name: string;
   coordinates: [number, number];
   home?: boolean;
+  /** Label side, for cities close enough that a label above would cover a neighbor. */
+  label?: "top" | "bottom" | "left";
 };
+
+const labelOffsets = { top: [0, -7], bottom: [0, 7], left: [-7, 0] } as const;
 
 const houston: [number, number] = [29.7604, -95.3698];
 
@@ -23,6 +27,8 @@ const cities: City[] = [
   { name: "Conroe", coordinates: [30.3119, -95.4561] },
   { name: "Alvin", coordinates: [29.4238, -95.2441] },
   { name: "League City", coordinates: [29.5075, -95.0949] },
+  { name: "Richmond", coordinates: [29.5822, -95.7608], label: "bottom" },
+  { name: "Fulshear", coordinates: [29.693, -95.8999], label: "left" },
 ];
 
 export function ServiceAreaLeaflet() {
@@ -62,7 +68,12 @@ export function ServiceAreaLeaflet() {
               weight: 2,
             }}
           >
-            <Tooltip permanent direction="top" offset={[0, -7]} opacity={1}>
+            <Tooltip
+              permanent
+              direction={city.label ?? "top"}
+              offset={[...labelOffsets[city.label ?? "top"]]}
+              opacity={1}
+            >
               {city.name}
             </Tooltip>
           </CircleMarker>

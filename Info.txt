@@ -43,7 +43,7 @@ Notas:
 - Double Pane Windows
 
 3. Service areas publicadas
-Houston, Katy, Sugar Land, Cypress, Spring, Tomball, Humble, Conroe, Alvin, League City (TX)
+Houston, Katy, Sugar Land, Cypress, Spring, Tomball, Humble, Conroe, Alvin, League City, Richmond, Fulshear (TX)
 
 4. Paleta (logo → CSS variables en app/globals.css)
 - Forest green (nombre): --color-forest #0a6b2e

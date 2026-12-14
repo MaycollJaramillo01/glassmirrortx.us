@@ -174,6 +174,8 @@
       ["Conroe", [30.3119, -95.4561]],
       ["Alvin", [29.4238, -95.2441]],
       ["League City", [29.5075, -95.0949]],
+      ["Richmond", [29.5822, -95.7608], false, "bottom"],
+      ["Fulshear", [29.693, -95.8999], false, "left"],
     ];
 
     const map = L.map(mapEl, { center: houston, zoom: 9, minZoom: 8, maxZoom: 14, scrollWheelZoom: false });
@@ -187,7 +189,9 @@
       fillOpacity: 0.1,
       weight: 2,
     }).addTo(map);
-    for (const [name, coordinates, home] of cities) {
+    // Optional fourth entry: label side, for cities whose label above would cover a neighbor.
+    const labelOffsets = { top: [0, -7], bottom: [0, 7], left: [-7, 0] };
+    for (const [name, coordinates, home, label = "top"] of cities) {
       L.circleMarker(coordinates, {
         radius: home ? 9 : 6,
         color: "#f4f8f9",
@@ -195,7 +199,7 @@
         fillOpacity: 1,
         weight: 2,
       })
-        .bindTooltip(name, { permanent: true, direction: "top", offset: [0, -7], opacity: 1 })
+        .bindTooltip(name, { permanent: true, direction: label, offset: labelOffsets[label], opacity: 1 })
         .addTo(map);
     }
   }

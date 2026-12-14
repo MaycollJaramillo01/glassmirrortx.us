@@ -18,7 +18,7 @@ export const homeFaqs: FAQ[] = [
   {
     question: "What areas do you serve around Houston, TX?",
     answer:
-      `We are based in Houston and serve communities within about ${business.radiusMiles} miles, including Katy, Sugar Land, Cypress, Spring, Tomball, Humble, Conroe, Alvin and League City. If you are nearby and need shower glass, mirrors, windows or glass repair, call ${business.phone} to confirm.`,
+      `We are based in Houston and serve communities within about ${business.radiusMiles} miles, including Katy, Sugar Land, Cypress, Spring, Tomball, Humble, Conroe, Alvin, League City, Richmond and Fulshear. If you are nearby and need shower glass, mirrors, windows or glass repair, call ${business.phone} to confirm.`,
   },
   {
     question: "Do you work on residential and commercial properties?",

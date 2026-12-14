@@ -110,7 +110,7 @@ export const serviceAreas: ServiceArea[] = [
         note: "Wide vanities and designer baths need mirrors cut to the wall between sconces rather than stock sizes.",
       },
     ],
-    nearbyAreas: ["houston-tx", "sugar-land-tx", "cypress-tx"],
+    nearbyAreas: ["houston-tx", "sugar-land-tx", "fulshear-tx", "cypress-tx"],
     faq: [
       {
         question: "Do you serve Katy from Houston?",
@@ -171,7 +171,7 @@ export const serviceAreas: ServiceArea[] = [
         note: "Failed insulated units — fog between the panes — are a common heat-related call on established Sugar Land elevations.",
       },
     ],
-    nearbyAreas: ["houston-tx", "katy-tx", "alvin-tx"],
+    nearbyAreas: ["houston-tx", "katy-tx", "richmond-tx", "alvin-tx"],
     faq: [
       {
         question: "Is Sugar Land in your service area?",
@@ -622,6 +622,127 @@ export const serviceAreas: ServiceArea[] = [
       },
     ],
   },
+  {
+    slug: "richmond-tx",
+    city: "Richmond",
+    state: "Texas",
+    stateCode: "TX",
+    county: "Fort Bend County",
+    distanceMiles: 30,
+    seoTitle: "Glass & Mirror Services in Richmond, TX | Martinez Orlyn",
+    metaDescription:
+      "Glass and mirror services in Richmond, TX. Custom showers, mirrors, window glass and repair for Fort Bend homes and businesses. Call (832) 253-2925.",
+    h1: "Glass & Mirror Services in Richmond, TX",
+    eyebrow: "Fort Bend County • ~30 miles",
+    intro:
+      "Richmond is the Fort Bend County seat, set on the Brazos River southwest of Houston, where a historic downtown sits alongside fast-growing planned communities. Martinez Orlyn Glass & Mirror serves Richmond homes and businesses from our Houston base with custom shower enclosures, mirrors, window glass and glass repair.",
+    context: {
+      heading: "Working in Richmond",
+      paragraphs: [
+        "Richmond’s work splits along its two kinds of housing. Older homes near the historic downtown tend to need replacement panes, door glass and reglazing in openings that were never a standard size. The newer subdivisions spreading out along the Grand Parkway and FM 359 bring the other side of the job: primary baths finished with tile that are ready for custom shower glass and wide vanity mirrors.",
+        "US-59 / I-69 and US-90A connect Richmond to Houston, which keeps measure-and-install visits practical. Glass is fabricated to the field measurements taken once the opening is finished, so the second trip is for installation, not adjustments.",
+        "Offices, shops and county-area businesses in Richmond also call for storefront, door and interior glass. Call (832) 253-2925 to request an appointment for glass or mirror work in Richmond.",
+      ],
+    },
+    featuredServices: [
+      {
+        slug: "custom-shower-enclosures",
+        note: "New primary baths in Richmond’s planned communities are ready for enclosure glass once tile and fixtures are set.",
+      },
+      {
+        slug: "reglazing",
+        note: "Older wood windows and doors near the historic downtown often need new glass set and sealed rather than a full replacement.",
+      },
+      {
+        slug: "custom-mirrors",
+        note: "Double vanities and larger baths call for mirrors cut to the wall between lights instead of stock sizes.",
+      },
+    ],
+    nearbyAreas: ["sugar-land-tx", "fulshear-tx", "katy-tx", "houston-tx"],
+    faq: [
+      {
+        question: "Do you serve Richmond, TX?",
+        answer:
+          "Yes. Richmond is about thirty miles southwest of our Houston base in Fort Bend County and is part of our regular service area for shower glass, mirrors and window work.",
+      },
+      {
+        question: "Can you replace glass in older Richmond homes?",
+        answer:
+          "Yes. We replace broken panes and reglaze older windows and doors, cutting the glass to the existing opening so the frame can stay.",
+      },
+      {
+        question: "Do you install custom shower glass in Richmond?",
+        answer:
+          "Yes. We measure the finished opening, fabricate the enclosure and install frameless or framed systems. Call (832) 253-2925 to schedule.",
+      },
+      {
+        question: "How do I request an appointment in Richmond?",
+        answer:
+          "Call (832) 253-2925 or use the appointment request on the site. We will confirm the Richmond address and the glass or mirror work you need.",
+      },
+    ],
+  },
+
+  {
+    slug: "fulshear-tx",
+    city: "Fulshear",
+    state: "Texas",
+    stateCode: "TX",
+    county: "Fort Bend County",
+    distanceMiles: 35,
+    seoTitle: "Glass & Mirror Services in Fulshear, TX | Martinez Orlyn",
+    metaDescription:
+      "Glass and mirror services in Fulshear, TX. Custom shower glass, mirrors and window glass for new and growing Fort Bend homes. Call (832) 253-2925.",
+    h1: "Glass & Mirror Services in Fulshear, TX",
+    eyebrow: "Fort Bend County • ~35 miles",
+    intro:
+      "Fulshear is one of the fastest-growing cities west of Houston, a small town that has filled in with large master-planned neighborhoods in northern Fort Bend County. Martinez Orlyn Glass & Mirror serves Fulshear homeowners, builders and businesses from our Houston base with custom shower glass, mirrors, window glass and glass repair.",
+    context: {
+      heading: "Working in Fulshear",
+      paragraphs: [
+        "Most of Fulshear’s homes are recent builds, and much of the glass work follows the move-in: frameless shower enclosures replacing builder-grade doors, mirrors sized to double vanities, and mirrored walls for home gyms and dressing rooms. Because the houses are new, the openings are usually square and the job comes down to measuring the finished tile accurately.",
+        "Fulshear sits past Katy along FM 1093 and FM 359, with the Westpark Tollway and I-10 as the routes in from Houston. That drive is part of our regular week, and appointments are scheduled to cover the measure and the install without repeat trips.",
+        "Large west-facing windows on open floor plans also bring heat and glare questions, which is where solar screens and insulated glass come in. Call (832) 253-2925 to request an appointment in Fulshear.",
+      ],
+    },
+    featuredServices: [
+      {
+        slug: "custom-shower-enclosures",
+        note: "Frameless glass is a common upgrade over the builder-grade shower doors in Fulshear’s newer homes.",
+      },
+      {
+        slug: "mirrored-walls",
+        note: "Home gyms, dance rooms and dressing areas in larger Fulshear homes are a frequent fit for full mirrored walls.",
+      },
+      {
+        slug: "solar-screens",
+        note: "Wide west-facing windows in open floor plans take the afternoon sun; solar screens cut the heat and glare.",
+      },
+    ],
+    nearbyAreas: ["katy-tx", "richmond-tx", "sugar-land-tx", "houston-tx"],
+    faq: [
+      {
+        question: "Is Fulshear in your service area?",
+        answer:
+          "Yes. Fulshear is about thirty-five miles west of our Houston base, just past Katy, and is a regular area for shower glass, mirrors and window work.",
+      },
+      {
+        question: "Can you replace a builder-grade shower door with frameless glass?",
+        answer:
+          "Yes. We remove the existing door, measure the opening and install a custom frameless or framed enclosure fabricated to fit it.",
+      },
+      {
+        question: "Do you install mirrored walls in Fulshear homes?",
+        answer:
+          "Yes. We measure the wall, cut the mirror panels to fit around outlets and trim, and install them for home gyms, studios and dressing rooms.",
+      },
+      {
+        question: "How do I book an appointment in Fulshear?",
+        answer:
+          "Call (832) 253-2925 or request an appointment online. We will confirm the Fulshear address and project, then set a time to measure.",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
@@ -646,6 +767,8 @@ export const primaryAreaSlugs = [
   "conroe-tx",
   "alvin-tx",
   "league-city-tx",
+  "richmond-tx",
+  "fulshear-tx",
 ] as const;
 
 /**
@@ -657,7 +780,6 @@ export const additionalCommunities = [
   "Pearland",
   "The Woodlands",
   "Missouri City",
-  "Richmond",
   "Rosenberg",
   "Friendswood",
   "Baytown",

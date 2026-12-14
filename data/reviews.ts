@@ -6,7 +6,7 @@ import { business } from "./business";
  * Google Business Profile social proof.
  *
  * Rating and count verified on the public Google Knowledge Panel /
- * Maps place for Martinez Orlyn Glass & Mirror (Oct 2026); the numbers
+ * Maps place for Martinez Orlyn Glass & Mirror (Dec 2026); the numbers
  * themselves live in data/business.ts.
  * Quotes are recent Google reviews pasted by the team — never invented.
  */
