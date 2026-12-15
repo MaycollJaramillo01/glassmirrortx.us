@@ -78,7 +78,7 @@ export const business = {
    * Featured quotes live in data/reviews.ts.
    */
   googleRating: 4.9,
-  googleReviewCount: 179,
+  googleReviewCount: 180,
 
   messenger: "https://m.me/MartinezOrlyn",
   whatsapp: "https://wa.me/18322532925",

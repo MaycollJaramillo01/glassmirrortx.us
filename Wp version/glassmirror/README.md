@@ -1,5 +1,10 @@
 # Tema WordPress — Martinez Orlyn Glass & Mirror
 
+> **No subir `glassmirror.zip` al sitio en vivo.** Esta carpeta es la versión 1.1.0.
+> glassmirrortx.us usa la 1.3.1, hecha fuera de este repositorio, y este zip la
+> sustituiría y borraría sus cambios. Para el sitio en vivo, ver
+> `Wp version/update-1.3.2/LEEME.md`.
+
 Port del sitio Next.js (raíz del repo) a un tema clásico de WordPress: mismo diseño,
 mismo texto y mismas URLs. Al activarlo, todo el sitio funciona sin crear páginas.
 
@@ -67,7 +72,7 @@ El código ya redirige y etiqueta lo que puede. Estos pasos son del panel:
 3. **Search Console**: enviar `https://glassmirrortx.us/glassmirror-sitemap.xml`
    y revisar Páginas → Duplicados y Redirecciones después del despliegue.
 4. **Perfil de Negocio**: confirmar que teléfono, dirección, horario, licencia
-   T189489 y las reseñas del schema (4.9 / 179) coinciden con Google.
+   T189489 y las reseñas del schema (4.9 / 180) coinciden con Google.
 
 ## Rehacer el zip
 
